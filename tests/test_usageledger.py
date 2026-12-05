@@ -130,9 +130,9 @@ class CliTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as p:
             process = self.run_cli("demo", "--out", p, "--events", 31)
             self.assertEqual(process.returncode, 0, process.stderr)
-            data = json.loads((Path(p) / "report.json").read_text())
+            data = json.loads((Path(p) / "report.json").read_text(encoding="utf-8"))
             self.assertEqual(data["events_seen"], 31)
-            html = (Path(p) / "index.html").read_text()
+            html = (Path(p) / "index.html").read_text(encoding="utf-8")
             self.assertIn("UsageLedger", html)
             self.assertIn("<details>", html)
             self.assertNotIn("<script", html)
@@ -148,13 +148,14 @@ class CliTest(unittest.TestCase):
                 self.assertEqual(run.returncode, 0, run.stderr)
             a = self.run_cli("audit", "--db", db, "--out", root / "review", "--period", "2026-06")
             self.assertEqual(a.returncode, 0, a.stderr)
-            self.assertEqual(json.loads((root / "review/report.json").read_text())["events_seen"], 21)
+            self.assertEqual(json.loads((root / "review/report.json").read_text(encoding="utf-8"))["events_seen"], 21)
 
     def test_bad_source_file_fails_loudly_and_rolls_back(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             bad = root / "bad.jsonl"
-            bad.write_text(json.dumps(next(events(1))) + '\n{"units":2,"units":3}\n')
+            bad.write_text(json.dumps(next(events(1))) + '\n{"units":2,"units":3}\n',
+                           encoding="utf-8")
             db = root / "ledger.sqlite"
             run = self.run_cli("ingest", "--db", db, "--stream", "usage", bad)
             self.assertEqual(run.returncode, 2)
