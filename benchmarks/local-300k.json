@@ -1,0 +1,57 @@
+{
+  "recorded_numbers_are_synthetic": true,
+  "usage_events": 300000,
+  "imports": {
+    "rates": {
+      "inserted": 2,
+      "duplicates": 0
+    },
+    "usage": {
+      "inserted": 300000,
+      "duplicates": 0
+    },
+    "invoices": {
+      "inserted": 300001,
+      "duplicates": 30000
+    }
+  },
+  "usage_replay": {
+    "inserted": 0,
+    "duplicates": 300000
+  },
+  "checks": {
+    "amounts": true,
+    "flags": true,
+    "invoice_dedup": true,
+    "durable_usage_replay": true,
+    "integrity": true
+  },
+  "rub_minor": {
+    "expected_minor": 270000000,
+    "matched_invoice_minor": 245000000,
+    "leakage_minor": 53000000,
+    "overcharge_minor": 28000000,
+    "unrated_invoice_minor": 0,
+    "unlinked_invoice_minor": 25000321
+  },
+  "flags": {
+    "MISSING_INVOICE_LINE": 60000,
+    "MULTIPLE_INVOICE_LINES": 30000,
+    "ORPHAN_INVOICE_LINE": 1,
+    "OWNER_OR_CURRENCY_MISMATCH": 30000,
+    "QUANTITY_DRIFT": 30000,
+    "RATE_DRIFT": 60000
+  },
+  "finding_rows": 150001,
+  "seconds": {
+    "load": 4.781,
+    "replay_report_integrity": 5.707,
+    "total": 10.488
+  },
+  "database_bytes": 64684032,
+  "environment": {
+    "architecture": "x86_64",
+    "python": "3.12.16",
+    "sqlite": "3.53.1"
+  }
+}

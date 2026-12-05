@@ -1,0 +1,6 @@
+# The evidence packs and benchmark reports hash the bytes of the files next to
+# them, so a CRLF checkout would make a repository verify against itself and
+# fail. Keep every text file LF on every platform.
+* text=auto eol=lf
+*.png binary
+*.svg text eol=lf

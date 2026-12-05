@@ -1,0 +1,9 @@
+{"event_id":"U0000000","account":"tenant-000","plan":"pro","meter":"inference","currency":"RUB","day":"2026-06-01","units":100}
+{"event_id":"U0000001","account":"tenant-001","plan":"pro","meter":"inference","currency":"RUB","day":"2026-06-02","units":100}
+{"event_id":"U0000002","account":"tenant-002","plan":"pro","meter":"inference","currency":"RUB","day":"2026-06-03","units":100}
+{"event_id":"U0000003","account":"tenant-003","plan":"pro","meter":"inference","currency":"RUB","day":"2026-06-04","units":100}
+{"event_id":"U0000004","account":"tenant-004","plan":"pro","meter":"inference","currency":"RUB","day":"2026-06-05","units":100}
+{"event_id":"U0000005","account":"tenant-005","plan":"pro","meter":"inference","currency":"RUB","day":"2026-06-06","units":100}
+{"event_id":"U0000006","account":"tenant-006","plan":"pro","meter":"inference","currency":"RUB","day":"2026-06-07","units":100}
+{"event_id":"U0000007","account":"tenant-007","plan":"pro","meter":"inference","currency":"RUB","day":"2026-06-08","units":100}
+{"event_id":"U0000008","account":"tenant-008","plan":"pro","meter":"inference","currency":"RUB","day":"2026-06-09","units":100}

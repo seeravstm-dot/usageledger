@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "period": "2026-06",
+  "events_seen": 20,
+  "flags": {
+    "MISSING_INVOICE_LINE": 4,
+    "MULTIPLE_INVOICE_LINES": 2,
+    "ORPHAN_INVOICE_LINE": 1,
+    "OWNER_OR_CURRENCY_MISMATCH": 2,
+    "QUANTITY_DRIFT": 2,
+    "RATE_DRIFT": 4
+  },
+  "currencies": {
+    "RUB": {
+      "expected_minor": 16000,
+      "matched_invoice_minor": 14600,
+      "leakage_minor": 3000,
+      "overcharge_minor": 1600,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 1721
+    }
+  },
+  "accounts": [
+    {
+      "account": "foreign",
+      "currency": "RUB",
+      "expected_minor": 0,
+      "matched_invoice_minor": 0,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 1721
+    },
+    {
+      "account": "tenant-000",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 0,
+      "leakage_minor": 700,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-001",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 1400,
+      "leakage_minor": 0,
+      "overcharge_minor": 700,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-002",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 600,
+      "leakage_minor": 100,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-003",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 800,
+      "leakage_minor": 0,
+      "overcharge_minor": 100,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-004",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 0,
+      "leakage_minor": 700,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-005",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 700,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-006",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 700,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-007",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 700,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-008",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 700,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-009",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 700,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-010",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 0,
+      "leakage_minor": 700,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-011",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 1400,
+      "leakage_minor": 0,
+      "overcharge_minor": 700,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-012",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 600,
+      "leakage_minor": 100,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-013",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 800,
+      "leakage_minor": 0,
+      "overcharge_minor": 100,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-014",
+      "currency": "RUB",
+      "expected_minor": 700,
+      "matched_invoice_minor": 0,
+      "leakage_minor": 700,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-015",
+      "currency": "RUB",
+      "expected_minor": 1100,
+      "matched_invoice_minor": 1100,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-016",
+      "currency": "RUB",
+      "expected_minor": 1100,
+      "matched_invoice_minor": 1100,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-017",
+      "currency": "RUB",
+      "expected_minor": 1100,
+      "matched_invoice_minor": 1100,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-018",
+      "currency": "RUB",
+      "expected_minor": 1100,
+      "matched_invoice_minor": 1100,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    },
+    {
+      "account": "tenant-019",
+      "currency": "RUB",
+      "expected_minor": 1100,
+      "matched_invoice_minor": 1100,
+      "leakage_minor": 0,
+      "overcharge_minor": 0,
+      "unrated_invoice_minor": 0,
+      "unlinked_invoice_minor": 0
+    }
+  ],
+  "findings": [
+    {
+      "event": {
+        "event_id": "U0000000",
+        "account": "tenant-000",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-01",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "MISSING_INVOICE_LINE"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 0,
+      "delta_minor": 700,
+      "invoice_lines": []
+    },
+    {
+      "event": {
+        "event_id": "U0000001",
+        "account": "tenant-001",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-02",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "MULTIPLE_INVOICE_LINES",
+        "QUANTITY_DRIFT"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 1400,
+      "delta_minor": -700,
+      "invoice_lines": [
+        {
+          "line_id": "L0000001",
+          "invoice_id": "INV-tenant-001",
+          "event_id": "U0000001",
+          "account": "tenant-001",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 700
+        },
+        {
+          "line_id": "L0000001-second",
+          "invoice_id": "INV-tenant-001",
+          "event_id": "U0000001",
+          "account": "tenant-001",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 700
+        }
+      ]
+    },
+    {
+      "event": {
+        "event_id": "U0000002",
+        "account": "tenant-002",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-03",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "RATE_DRIFT"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 600,
+      "delta_minor": 100,
+      "invoice_lines": [
+        {
+          "line_id": "L0000002",
+          "invoice_id": "INV-tenant-002",
+          "event_id": "U0000002",
+          "account": "tenant-002",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 600
+        }
+      ]
+    },
+    {
+      "event": {
+        "event_id": "U0000003",
+        "account": "tenant-003",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-04",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "RATE_DRIFT"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 800,
+      "delta_minor": -100,
+      "invoice_lines": [
+        {
+          "line_id": "L0000003",
+          "invoice_id": "INV-tenant-003",
+          "event_id": "U0000003",
+          "account": "tenant-003",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 800
+        }
+      ]
+    },
+    {
+      "event": {
+        "event_id": "U0000004",
+        "account": "tenant-004",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-05",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "OWNER_OR_CURRENCY_MISMATCH",
+        "MISSING_INVOICE_LINE"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 0,
+      "delta_minor": 700,
+      "invoice_lines": [
+        {
+          "line_id": "L0000004",
+          "invoice_id": "INV-tenant-004",
+          "event_id": "U0000004",
+          "account": "foreign",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 700
+        }
+      ]
+    },
+    {
+      "event": {
+        "event_id": "U0000010",
+        "account": "tenant-010",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-11",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "MISSING_INVOICE_LINE"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 0,
+      "delta_minor": 700,
+      "invoice_lines": []
+    },
+    {
+      "event": {
+        "event_id": "U0000011",
+        "account": "tenant-011",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-12",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "MULTIPLE_INVOICE_LINES",
+        "QUANTITY_DRIFT"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 1400,
+      "delta_minor": -700,
+      "invoice_lines": [
+        {
+          "line_id": "L0000011",
+          "invoice_id": "INV-tenant-011",
+          "event_id": "U0000011",
+          "account": "tenant-011",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 700
+        },
+        {
+          "line_id": "L0000011-second",
+          "invoice_id": "INV-tenant-011",
+          "event_id": "U0000011",
+          "account": "tenant-011",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 700
+        }
+      ]
+    },
+    {
+      "event": {
+        "event_id": "U0000012",
+        "account": "tenant-012",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-13",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "RATE_DRIFT"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 600,
+      "delta_minor": 100,
+      "invoice_lines": [
+        {
+          "line_id": "L0000012",
+          "invoice_id": "INV-tenant-012",
+          "event_id": "U0000012",
+          "account": "tenant-012",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 600
+        }
+      ]
+    },
+    {
+      "event": {
+        "event_id": "U0000013",
+        "account": "tenant-013",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-14",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "RATE_DRIFT"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 800,
+      "delta_minor": -100,
+      "invoice_lines": [
+        {
+          "line_id": "L0000013",
+          "invoice_id": "INV-tenant-013",
+          "event_id": "U0000013",
+          "account": "tenant-013",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 800
+        }
+      ]
+    },
+    {
+      "event": {
+        "event_id": "U0000014",
+        "account": "tenant-014",
+        "plan": "pro",
+        "meter": "inference",
+        "currency": "RUB",
+        "day": "2026-06-15",
+        "units": 100,
+        "revision": "r-old",
+        "effective_day": "2026-05-01",
+        "unit_minor": 7
+      },
+      "flags": [
+        "OWNER_OR_CURRENCY_MISMATCH",
+        "MISSING_INVOICE_LINE"
+      ],
+      "expected_minor": 700,
+      "matched_invoice_minor": 0,
+      "delta_minor": 700,
+      "invoice_lines": [
+        {
+          "line_id": "L0000014",
+          "invoice_id": "INV-tenant-014",
+          "event_id": "U0000014",
+          "account": "foreign",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 700
+        }
+      ]
+    },
+    {
+      "event": {
+        "event_id": "unknown",
+        "day": null
+      },
+      "flags": [
+        "ORPHAN_INVOICE_LINE"
+      ],
+      "expected_minor": null,
+      "matched_invoice_minor": null,
+      "delta_minor": null,
+      "invoice_lines": [
+        {
+          "line_id": "L-orphan",
+          "invoice_id": "INV-foreign",
+          "event_id": "unknown",
+          "account": "foreign",
+          "currency": "RUB",
+          "period": "2026-06",
+          "units": 100,
+          "amount_minor": 321
+        }
+      ]
+    }
+  ]
+}

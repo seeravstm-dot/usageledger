@@ -1,0 +1,11 @@
+{"line_id":"L0000001","invoice_id":"INV-tenant-001","event_id":"U0000001","account":"tenant-001","currency":"RUB","period":"2026-06","units":100,"amount_minor":700}
+{"line_id":"L0000001","invoice_id":"INV-tenant-001","event_id":"U0000001","account":"tenant-001","currency":"RUB","period":"2026-06","units":100,"amount_minor":700}
+{"line_id":"L0000001-second","invoice_id":"INV-tenant-001","event_id":"U0000001","account":"tenant-001","currency":"RUB","period":"2026-06","units":100,"amount_minor":700}
+{"line_id":"L0000002","invoice_id":"INV-tenant-002","event_id":"U0000002","account":"tenant-002","currency":"RUB","period":"2026-06","units":100,"amount_minor":600}
+{"line_id":"L0000003","invoice_id":"INV-tenant-003","event_id":"U0000003","account":"tenant-003","currency":"RUB","period":"2026-06","units":100,"amount_minor":800}
+{"line_id":"L0000004","invoice_id":"INV-tenant-004","event_id":"U0000004","account":"foreign","currency":"RUB","period":"2026-06","units":100,"amount_minor":700}
+{"line_id":"L0000005","invoice_id":"INV-tenant-005","event_id":"U0000005","account":"tenant-005","currency":"RUB","period":"2026-06","units":100,"amount_minor":700}
+{"line_id":"L0000006","invoice_id":"INV-tenant-006","event_id":"U0000006","account":"tenant-006","currency":"RUB","period":"2026-06","units":100,"amount_minor":700}
+{"line_id":"L0000007","invoice_id":"INV-tenant-007","event_id":"U0000007","account":"tenant-007","currency":"RUB","period":"2026-06","units":100,"amount_minor":700}
+{"line_id":"L0000008","invoice_id":"INV-tenant-008","event_id":"U0000008","account":"tenant-008","currency":"RUB","period":"2026-06","units":100,"amount_minor":700}
+{"line_id":"L-orphan","invoice_id":"INV-foreign","event_id":"unknown","account":"foreign","currency":"RUB","period":"2026-06","units":100,"amount_minor":321}
